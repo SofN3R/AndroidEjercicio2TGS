@@ -31,7 +31,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="6dp"
-            android:text="El tiempo, a tu manera"
+            android:text="Consulta el clima cuando quieras"
             android:textColor="#17213A"
             android:textSize="27sp"
             android:textStyle="bold" />
